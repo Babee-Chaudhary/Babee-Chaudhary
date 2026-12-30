@@ -1,11 +1,6 @@
 - 👋 Hi, I’m @Babee-Chaudhary
-- 👀 I’m interested in Coding
-- 🌱 I’m currently learning programming
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact:  ...
-<!---
-Babee-Chaudhary/Babee-Chaudhary is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- 👀 I’m interested in financial & Economical thing
+- 🌱 I am currently a financial analyist
+- 💞️ I’m looking to collaborate on  some propfirm
+- 📫 How to reach me  Babeedahit63@gmail.com
+ 
